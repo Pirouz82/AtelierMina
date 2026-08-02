@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atelier Mina — Cake &amp; Finger Food</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Playfair+Display:wght@700;800;900&family=Poppins:wght@300;400;500;600&family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute;" aria-hidden="true">
+  <defs>
+    <symbol id="brandWreath" viewBox="0 0 140 140">
+      <circle cx="70" cy="70" r="52" stroke="var(--rose)" stroke-width="1.5" fill="none"/>
+      <g fill="var(--rose)">
+        <path transform="translate(122,70) rotate(90) scale(1)" d="M0,-3 C1.6,-1.4 1.6,1.4 0,3 C-1.6,1.4 -1.6,-1.4 0,-3 Z"/>
+        <path transform="translate(118.05,89.9) rotate(112.5) scale(0.85)" d="M0,-3 C1.6,-1.4 1.6,1.4 0,3 C-1.6,1.4 -1.6,-1.4 0,-3 Z"/>
+        <path transform="translate(106.8,106.8) rotate(135) scale(1)" d="M0,-3 C1.6,-1.4 1.6,1.4 0,3 C-1.6,1.4 -1.6,-1.4 0,-3 Z"/>
+        <path transform="translate(89.9,118.05) rotate(157.5) scale(0.85)" d="M0,-3 C1.6,-1.4 1.6,1.4 0,3 C-1.6,1.4 -1.6,-1.4 0,-3 Z"/>
+        <path transform="translate(70,122) rotate(180) scale(1)" d="M0,-3 C1.6,-1.4 1.6,1.4 0,3 C-1.6,1.4 -1.6,-1.4 0,-3 Z"/>
+        <path transform="translate(50.1,118.05) rotate(202.5) scale(0.85)" d="M0,-3 C1.6,-1.4 1.6,1.4 0,3 C-1.6,1.4 -1.6,-1.4 0,-3 Z"/>
+        <path transform="translate(33.2,106.8) rotate(225) scale(1)" d="M0,-3 C1.6,-1.4 1.6,1.4 0,3 C-1.6,1.4 -1.6,-1.4 0,-3 Z"/>
+        <path transform="translate(21.95,89.9) rotate(247.5) scale(0.85)" d="M0,-3 C1.6,-1.4 1.6,1.4 0,3 C-1.6,1.4 -1.6,-1.4 0,-3 Z"/>
+        <path transform="translate(18,70) rotate(270) scale(1)" d="M0,-3 C1.6,-1.4 1.6,1.4 0,3 C-1.6,1.4 -1.6,-1.4 0,-3 Z"/>
+        <path transform="translate(21.95,50.1) rotate(292.5) scale(0.85)" d="M0,-3 C1.6,-1.4 1.6,1.4 0,3 C-1.6,1.4 -1.6,-1.4 0,-3 Z"/>
+        <path transform="translate(33.2,33.2) rotate(315) scale(1)" d="M0,-3 C1.6,-1.4 1.6,1.4 0,3 C-1.6,1.4 -1.6,-1.4 0,-3 Z"/>
+        <path transform="translate(50.1,21.95) rotate(337.5) scale(0.85)" d="M0,-3 C1.6,-1.4 1.6,1.4 0,3 C-1.6,1.4 -1.6,-1.4 0,-3 Z"/>
+        <path transform="translate(70,18) rotate(0) scale(1)" d="M0,-3 C1.6,-1.4 1.6,1.4 0,3 C-1.6,1.4 -1.6,-1.4 0,-3 Z"/>
+        <path transform="translate(89.9,21.95) rotate(22.5) scale(0.85)" d="M0,-3 C1.6,-1.4 1.6,1.4 0,3 C-1.6,1.4 -1.6,-1.4 0,-3 Z"/>
+        <path transform="translate(106.8,33.2) rotate(45) scale(1)" d="M0,-3 C1.6,-1.4 1.6,1.4 0,3 C-1.6,1.4 -1.6,-1.4 0,-3 Z"/>
+        <path transform="translate(118.05,50.1) rotate(67.5) scale(0.85)" d="M0,-3 C1.6,-1.4 1.6,1.4 0,3 C-1.6,1.4 -1.6,-1.4 0,-3 Z"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo serif">
+      <svg viewBox="0 0 60 60" fill="none">
+        <use href="#brandWreath" x="0" y="0" width="60" height="60"/>
+        <text x="30" y="40" text-anchor="middle" font-family="'Playfair Display', serif" font-weight="800" font-size="27" fill="var(--cream)">M</text>
+      </svg>
+      <span class="logo-wordmark"><span data-i18n="brand_atelier">Atelier</span> <span class="logo-mina" data-i18n="brand_mina">Mina</span></span>
+    </div>
+    <nav class="main-nav">
+      <a href="#home" data-i18n="nav_home">Home</a>
+      <a href="#about" data-i18n="nav_about">Our Story</a>
+      <a href="menu.html" data-i18n="nav_menu">Menu</a>
+      <a href="#custom-order" data-i18n="nav_custom">Custom Order</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-switch" id="langSwitch">
+        <span data-lang="en" class="active">EN</span><span>/</span><span data-lang="fa">FA</span>
+      </button>
+      <button class="btn btn-sm" id="openOrderTop" data-i18n="nav_order_btn">Order Now</button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <div class="eyebrow" data-i18n="hero_eyebrow">Handcrafted for your moments</div>
+        <h1 class="serif" data-i18n="hero_title">Cakes shaped<br>like your best stories</h1>
+        <p class="lead" data-i18n="hero_lead">Cream and fondant cakes, plus a full finger-food table, designed one occasion at a time — birthdays, weddings, anniversaries, and everything worth celebrating.</p>
+        <div class="hero-ctas">
+          <button class="btn" id="heroOrderBtn" data-i18n="hero_cta_primary">Start an Order</button>
+          <a href="menu.html" class="btn btn-ghost" data-i18n="hero_cta_secondary">View the Menu</a>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>500+</b><span data-i18n="stat_1">Celebrations served</span></div>
+          <div class="stat"><b>9</b><span data-i18n="stat_2">Signature collections</span></div>
+          <div class="stat"><b>100%</b><span data-i18n="stat_3">Made to order</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/hero-cake.png" alt="Atelier Mina Luxury Cake">
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="wrap about-inner">
+      <div class="about-photo">
+        <img src="assets/about.jpg" alt="Atelier Mina - pastry chef at work">
+      </div>
+      <div class="about-text">
+        <div class="eyebrow" data-i18n="about_eyebrow">The Atelier</div>
+        <h2 class="serif" data-i18n="about_title">A pastry chef's craft, plated for every table</h2>
+        <p data-i18n="about_p1">Every cake begins as a sketch and ends as a memory. I work in cream and fondant, building each tier by hand — from soft, whipped finishes to sculpted sugar-paste details — for birthdays, weddings, anniversaries and the moments in between.</p>
+        <p data-i18n="about_p2">Alongside the cakes, I set full finger-food tables: delicate sweets and savory bites styled to match your event, so the whole table tells one story.</p>
+        <div class="signature-line">
+          <svg viewBox="0 0 170 30" fill="none"><path d="M2 20 Q20 4 35 20 T68 20 T101 20 T134 20 T167 20" stroke="var(--gold)" stroke-width="1.4"/></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="menu">
+    <div class="wrap">
+      <div class="menu-head">
+        <div>
+          <div class="eyebrow" data-i18n="menu_eyebrow">Signature Collections</div>
+          <h2 class="serif" data-i18n="menu_title">Menu &amp; Gallery</h2>
+        </div>
+        <a href="menu.html" class="btn btn-ghost btn-sm" data-i18n="view_full_menu">View full menu</a>
+      </div>
+      <div class="menu-grid" id="menuGrid" data-limit="6"></div>
+    </div>
+  </section>
+
+  <section id="custom-order" class="custom-cta">
+    <div class="wrap">
+      <div>
+        <h2 class="serif" data-i18n="custom_title">Have something specific in mind?</h2>
+        <p data-i18n="custom_lead">Tell me the occasion, the flavors, the colors — I'll design a cake and finger-food table built entirely around it.</p>
+      </div>
+      <button class="btn" id="openCustomOrder" data-i18n="custom_cta">Request a Custom Order</button>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap contact-inner">
+      <div>
+        <div class="eyebrow" data-i18n="contact_eyebrow">Get in touch</div>
+        <h2 class="serif" data-i18n="contact_title">Let's plan your celebration</h2>
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.34 1.78.64 2.63a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.45-1.21a2 2 0 0 1 2.11-.45c.85.3 1.73.52 2.63.64A2 2 0 0 1 22 16.92z"/></svg>
+          <span data-i18n="contact_phone_val">+98 912 000 0000</span>
+        </div>
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z"/><path d="m4 4 8 8 8-8"/></svg>
+          <span>hello@atelier-cake.com</span>
+        </div>
+        <div class="contact-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span data-i18n="contact_city">Tehran, Iran — orders taken across the city</span>
+        </div>
+      </div>
+      <div>
+        <button class="btn" id="openOrderContact" data-i18n="contact_cta">Place an Order</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <svg class="footer-logo" viewBox="0 0 240 80" width="140" height="48" aria-hidden="true">
+      <text x="120" y="28" text-anchor="middle" font-family="'Poppins', sans-serif" font-size="14" letter-spacing="8" fill="var(--cream)">ATELIER</text>
+      <text x="120" y="68" text-anchor="middle" font-family="'Playfair Display', serif" font-weight="800" font-size="40" fill="var(--rose)">MINA</text>
+    </svg>
+    <div class="footer-bottom-row">
+      <span data-i18n="footer_text">&copy; 2026 Atelier Mina. Made to order, with care.</span>
+      <button class="admin-link" id="openAdmin" data-i18n="footer_admin">Admin</button>
+    </div>
+  </div>
+</footer>
+
+<!-- ORDER MODAL -->
+<div class="modal-overlay hidden" id="orderModal">
+  <div class="modal">
+    <button class="modal-close" id="closeOrder">&times;</button>
+    <h3 class="serif" data-i18n="order_title">Place Your Order</h3>
+    <div class="sub" id="orderSub" data-i18n="order_sub">Fill in the details and I'll confirm availability with you directly.</div>
+    <form id="orderForm">
+      <div class="field">
+        <label data-i18n="f_item">Item</label>
+        <select id="orderItem"></select>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label data-i18n="f_occasion">Occasion</label>
+          <select id="orderOccasion">
+            <option value="birthday" data-i18n="tag_birthday">Birthday</option>
+            <option value="wedding" data-i18n="tag_wedding">Wedding</option>
+            <option value="anniversary" data-i18n="tag_anniversary">Anniversary</option>
+            <option value="other" data-i18n="tag_other">Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label data-i18n="f_size">Size / Servings</label>
+          <input type="text" id="orderSize" placeholder="e.g. 20 servings">
+        </div>
+      </div>
+      <div class="field">
+        <label data-i18n="f_date">Date Needed</label>
+        <input type="date" id="orderDate" required>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label data-i18n="f_name">Full Name</label>
+          <input type="text" id="orderName" required>
+        </div>
+        <div class="field">
+          <label data-i18n="f_phone">Phone</label>
+          <input type="tel" id="orderPhone" required>
+        </div>
+      </div>
+      <div class="field">
+        <label data-i18n="f_message">Notes (flavors, colors, message on cake...)</label>
+        <textarea id="orderMessage"></textarea>
+      </div>
+
+      <div class="field">
+        <label data-i18n="f_order_image">Reference image (optional)</label>
+        <p class="img-rules" data-i18n="f_order_image_rules">JPG / PNG / WebP · max 800 KB · min 400px · max 1600px (long side) — upload a photo of the cake or design you want</p>
+        <input type="file" id="orderImage" accept="image/jpeg,image/png,image/webp">
+        <input type="hidden" id="orderImageData">
+        <div id="orderImagePreview" class="img-preview hidden"></div>
+        <p id="orderImageError" class="field-error"></p>
+      </div>
+
+      <p class="img-rules order-send-note" data-i18n="order_send_note">After submit, WhatsApp and Email will open with your order details.</p>
+      <button type="submit" class="btn modal-submit" data-i18n="f_submit">Submit Order</button>
+    </form>
+  </div>
+</div>
+
+<!-- ADMIN OVERLAY -->
+<div class="modal-overlay hidden" id="adminOverlay">
+  <div class="modal">
+    <button class="modal-close" id="closeAdmin">&times;</button>
+
+    <div id="adminLogin">
+      <div class="admin-login-box">
+        <h3 class="serif" data-i18n="admin_login_title">Admin Sign In</h3>
+        <div class="sub" data-i18n="admin_login_sub">Manage your products and view incoming orders.</div>
+        <div class="field">
+          <label data-i18n="admin_pw_label">Password</label>
+          <input type="password" id="adminPassword">
+        </div>
+        <button class="btn" id="adminLoginBtn" data-i18n="admin_login_btn" style="width:100%;">Sign In</button>
+        <div class="sub" id="adminLoginError" style="color:#B4463E; margin-top:10px;"></div>
+      </div>
+    </div>
+
+    <div id="adminDashboard" class="hidden">
+      <h3 class="serif" data-i18n="admin_dash_title">Studio Dashboard</h3>
+      <div class="admin-tabs">
+        <button class="admin-tab active" data-tab="products" data-i18n="admin_tab_products">Products</button>
+        <button class="admin-tab" data-tab="orders" data-i18n="admin_tab_orders">Orders</button>
+        <button class="admin-tab" data-tab="settings" data-i18n="admin_tab_settings">Settings</button>
+      </div>
+
+      <div id="tabProducts">
+        <div class="admin-toolbar">
+          <h4 data-i18n="admin_products_heading">All Products</h4>
+          <button class="btn btn-sm" id="showAddProduct" data-i18n="admin_add_product">+ Add Product</button>
+        </div>
+        <div id="productForm">
+          <input type="hidden" id="pfId">
+          <div class="field-row">
+            <div class="field"><label data-i18n="f_name_en">Name (English)</label><input id="pfNameEn"></div>
+            <div class="field"><label data-i18n="f_name_fa">Name (Persian)</label><input id="pfNameFa" dir="rtl"></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label data-i18n="f_desc_en">Description (English)</label><textarea id="pfDescEn"></textarea></div>
+            <div class="field"><label data-i18n="f_desc_fa">Description (Persian)</label><textarea id="pfDescFa" dir="rtl"></textarea></div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label data-i18n="f_category">Category</label>
+              <select id="pfCategory">
+                <option value="cake-cream" data-i18n="cat_cream">Cream Cakes</option>
+                <option value="cake-fondant" data-i18n="cat_fondant">Fondant Cakes</option>
+                <option value="finger-food" data-i18n="cat_finger">Finger Food</option>
+              </select>
+            </div>
+            <div class="field"><label data-i18n="f_price">Starting Price ($)</label><input type="number" id="pfPrice" min="0"></div>
+          </div>
+
+          <div class="field">
+            <label data-i18n="f_image">Product Image</label>
+            <p class="img-rules" data-i18n="f_image_rules">Required rules: JPG/PNG/WebP · max 800 KB · min 400px · max 1600px on the long side</p>
+            <input type="file" id="pfImage" accept="image/jpeg,image/png,image/webp">
+            <input type="hidden" id="pfImageData">
+            <div id="pfImagePreview" class="img-preview hidden"></div>
+            <p id="pfImageError" class="field-error"></p>
+          </div>
+          <div class="field">
+            <label data-i18n="f_icon">Icon Style</label>
+            <select id="pfIcon">
+              <option value="tiered">Tiered Cake</option>
+              <option value="drip">Drip Cake</option>
+              <option value="floral">Floral</option>
+              <option value="gold">Gold Leaf</option>
+              <option value="tart">Tart</option>
+              <option value="macaron">Macaron</option>
+              <option value="canape">Canapé</option>
+            </select>
+          </div>
+          <div class="field">
+            <label data-i18n="f_occasions">Occasions</label>
+            <div class="check-row">
+              <label class="check-item"><input type="checkbox" value="birthday" class="pfOcc"> <span data-i18n="tag_birthday">Birthday</span></label>
+              <label class="check-item"><input type="checkbox" value="wedding" class="pfOcc"> <span data-i18n="tag_wedding">Wedding</span></label>
+              <label class="check-item"><input type="checkbox" value="anniversary" class="pfOcc"> <span data-i18n="tag_anniversary">Anniversary</span></label>
+              <label class="check-item"><input type="checkbox" value="other" class="pfOcc"> <span data-i18n="tag_other">Other</span></label>
+            </div>
+          </div>
+          <div style="display:flex; gap:10px;">
+            <button class="btn btn-sm" id="saveProduct" data-i18n="f_save">Save Product</button>
+            <button class="btn btn-ghost btn-sm" id="cancelProduct" data-i18n="f_cancel">Cancel</button>
+          </div>
+        </div>
+        <div id="productsTableWrap"></div>
+      </div>
+
+      <div id="tabOrders" class="hidden">
+        <div class="admin-toolbar"><h4 data-i18n="admin_orders_heading">Incoming Orders</h4></div>
+        <div id="ordersTableWrap"></div>
+      </div>
+
+      <div id="tabSettings" class="hidden">
+        <div class="admin-toolbar"><h4 data-i18n="admin_settings_heading">Change Admin Password</h4></div>
+        <div class="field" style="max-width:320px;">
+          <label data-i18n="admin_new_pw">New Password</label>
+          <input type="password" id="newAdminPw">
+        </div>
+        <button class="btn btn-sm" id="saveAdminPw" data-i18n="f_save">Save</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="toast hidden" id="toast"></div>
+<script src="js/main.js"></script>
+</body>
+</html>
